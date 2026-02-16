@@ -1,0 +1,38 @@
+{
+  "name": "obsidian-kb-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Git-backed Obsidian knowledge bases",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "obsidian-kb-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsx src/index.ts",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.5",
+    "dayjs": "^1.11.13",
+    "execa": "^9.5.2",
+    "gray-matter": "^4.0.3",
+    "minisearch": "^7.1.2",
+    "tinyglobby": "^0.2.12",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^1.9.4",
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
